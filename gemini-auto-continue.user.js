@@ -9,8 +9,6 @@
 // @license      MIT
 // @homepageURL  https://github.com/RogerYong/gemini-web-auto-continue
 // @supportURL   https://github.com/RogerYong/gemini-web-auto-continue/issues
-// @updateURL    https://raw.githubusercontent.com/RogerYong/gemini-web-auto-continue/main/gemini-auto-continue.user.js
-// @downloadURL  https://raw.githubusercontent.com/RogerYong/gemini-web-auto-continue/main/gemini-auto-continue.user.js
 // @match        https://gemini.google.com/*
 // @grant        none
 // @run-at       document-idle
