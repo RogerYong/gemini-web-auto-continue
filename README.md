@@ -28,6 +28,14 @@
 
 4. 打开或刷新 `https://gemini.google.com`，右下角出现 **「自动继续: 开 (0/8)」** 即已生效。
 
+## 后台运行说明
+
+* **窗口被其他软件遮挡（未最小化，且 Gemini 是该窗口当前激活标签页）**：**基本正常生效**。即使窗口失焦，脚本也会自动走降级写入并点击发送按钮。
+* **切到其他标签页或最小化浏览器**：可能出现**明显延迟或暂时不触发**，原因包括浏览器的后台标签页定时器限流、Edge 睡眠标签页冻结，以及后台页面渲染暂停。
+* **推荐设置（让后台运行更稳定）**：
+  1. 将 Gemini 单独拖成一个**独立浏览器窗口**，切换到其他软件时**不要最小化**该窗口。
+  2. 在 Edge 的 **设置 → 系统和性能 → 优化性能** 中，将 `gemini.google.com` 加入 **「永不让这些站点进入睡眠状态」**。
+
 ## 免责声明
 
 * 本脚本为非官方社区自用工具，与 Google 无关，按 **MIT License** 开源。
@@ -45,5 +53,7 @@
 * **Local-only**: Runs 100% locally in your browser with no external requests.
 
 * **Note for Chromium 138+**: Enable **Allow User Scripts** on the Tampermonkey extension details page before use.
+
+* **Background tabs**: Works reliably when Gemini is the active tab in an unfocused (non-minimized) window; switching tabs or minimizing the browser may cause delays due to browser timer throttling or sleeping tabs. Keep Gemini in its own non-minimized window and exclude `gemini.google.com` from Edge Sleeping Tabs for best reliability.
 
 * **Disclaimer**: Unofficial open-source tool (MIT). UI updates on Gemini Web may require selector adjustments.
